@@ -279,7 +279,7 @@ function renderDetail(){
     var w = s.antworten[i] == null ? "" : esc(s.antworten[i]);
     html += '<div class="aufgabe" id="auf-' + i + '">' +
       '<div class="nr">' + (i+1) + '</div>' +
-      '<div class="rechnung">' + esc(a.text) + ' =</div>' +
+      '<div class="rechnung">' + esc(a.text) + (a.text.indexOf("=") === -1 ? ' =' : '') + '</div>' +
       '<input class="erg" id="eing-' + i + '" type="text" inputmode="decimal" autocomplete="off" placeholder="?" value="' + w + '">' +
       '</div>';
   });
